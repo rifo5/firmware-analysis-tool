@@ -1,0 +1,44 @@
+======================================================
+          FIRMWARE ANALYSIS TOOL - REPORT             
+======================================================
+
+------------------------------------------------------
+  File Information
+------------------------------------------------------
+File  : C:\Users\PC_\Desktop\Firmware analysis tool\test_firmware.bin
+Size  : 88 bytes
+
+------------------------------------------------------
+  Signature Scanner
+------------------------------------------------------
+Header type: ELF Binary
+Embedded files found: 2
+  Offset 0x0000003c : JPEG Image
+  Offset 0x00000042 : ZIP Archive
+
+------------------------------------------------------
+  String Extractor
+------------------------------------------------------
+Found 3 strings (min length=4):
+  [1] Hello World
+  [2] password123
+  [3] https://example.com
+
+------------------------------------------------------
+  Entropy Analyzer
+------------------------------------------------------
+Overall entropy: 5.1830 bits/byte
+  -> MEDIUM entropy: mixed content.
+
+Block entropy (256 bytes/block):
+  Offset 0x00000000 | entropy: 5.1830
+
+------------------------------------------------------
+  Hash Calculator
+------------------------------------------------------
+MD5   : bfd7b3b5f24726e4cb8b7f02882e8f41
+SHA256: fcf2a79f6f83611807988e5ed9db11223e1d97308ac8b9c1f3d75ecc7162baed
+
+======================================================
+                    END OF REPORT                     
+======================================================

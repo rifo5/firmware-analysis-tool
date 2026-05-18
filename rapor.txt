@@ -1,0 +1,1563 @@
+======================================================
+          FIRMWARE ANALYSIS TOOL - REPORT             
+======================================================
+
+------------------------------------------------------
+  File Information
+------------------------------------------------------
+File  : C:\Windows\System32\notepad.exe
+Size  : 360448 bytes
+
+------------------------------------------------------
+  Signature Scanner
+------------------------------------------------------
+Header type: PE Binary (MZ)
+Embedded files found: 16
+  Offset 0x00001b20 : PE Binary (MZ)
+  Offset 0x000022b6 : PE Binary (MZ)
+  Offset 0x000065c2 : GZip Archive
+  Offset 0x000098c9 : GZip Archive
+  Offset 0x00014031 : GZip Archive
+  Offset 0x0001423a : PE Binary (MZ)
+  Offset 0x0001564e : GZip Archive
+  Offset 0x00017a55 : PE Binary (MZ)
+  Offset 0x000180ea : PE Binary (MZ)
+  Offset 0x0001b9fc : PE Binary (MZ)
+  Offset 0x0003a3ab : LZMA Stream
+  Offset 0x0003a3db : LZMA Stream
+  Offset 0x0003bc48 : PNG Image
+  Offset 0x00042d94 : GZip Archive
+  Offset 0x00043d6d : GZip Archive
+  Offset 0x0004fcbb : GZip Archive
+
+------------------------------------------------------
+  String Extractor
+------------------------------------------------------
+Found 3461 strings (min length=4):
+  [1] !This program cannot be run in DOS mode.
+  [2] Richt
+  [3] .text
+  [4] `fothk
+  [5] `.rdata
+  [6] @.data
+  [7] .pdata
+  [8] @.didat
+  [9] .rsrc
+  [10] @.reloc
+  [11] D$pH
+  [12] L$pH3
+  [13] D$0H
+  [14] L$0H
+  [15] L$xH
+  [16] L$(I
+  [17] D$4H
+  [18] D$8H
+  [19] T$0A
+  [20] D$xM
+  [21] D$pI
+  [22] D$ H
+  [23] \$@H
+  [24] t!eH
+  [25] uxHc
+  [26] uTL+
+  [27] D$8H
+  [28] D$8H
+  [29] D$@H
+  [30] D$(H
+  [31] D$(H
+  [32] T$0H
+  [33] X WH
+  [34] T$PH
+  [35] L$XH
+  [36] T$PL
+  [37] L$0L
+  [38] L$`H
+  [39] L$(3
+  [40] \$hH
+  [41] @SVWH
+  [42] T$`H
+  [43] L$hH
+  [44] T$`L
+  [45] L$0L
+  [46] L$pH
+  [47] L$(3
+  [48] @_^[
+  [49]  H3E
+  [50] \$PH
+  [51] L$0H
+  [52] L$(H
+  [53] L$ 3
+  [54] L$PH
+  [55] D$PH
+  [56] D$@H
+  [57] L$ D
+  [58] ED$`H
+  [59] u/HcH<H
+  [60] ;csm
+  [61] \$03
+  [62] \$0H
+  [63] \$0H
+  [64] ntelA
+  [65] ineID
+  [66] Genu
+  [67] t(=`
+  [68] t!=p
+  [69]  w$H
+  [70] T$ H
+  [71] D$ "
+  [72] D$ $
+  [73] \$(3
+  [74] t$0H
+  [75] \$0H
+  [76] \$(L
+  [77] \$(L
+  [78] L$ H
+  [79] D$ f
+  [80] L$0f
+  [81] T$@f
+  [82] \$PH
+  [83] oD$ f
+  [84] oL$0f
+  [85] oT$@f
+  [86] o\$PH
+  [87] L$pH
+  [88] T$xL
+  [89] L$ H
+  [90] D$ f
+  [91] L$0f
+  [92] T$@f
+  [93] \$PH
+  [94] oD$ f
+  [95] oL$0f
+  [96] oT$@f
+  [97] o\$PH
+  [98] L$pH
+  [99] T$xL
+  [100] L$ H
+  ... (3361 more strings)
+
+------------------------------------------------------
+  Entropy Analyzer
+------------------------------------------------------
+Overall entropy: 6.4814 bits/byte
+  -> MEDIUM entropy: mixed content.
+
+Block entropy (256 bytes/block):
+  Offset 0x00000000 | entropy: 4.6623
+  Offset 0x00000100 | entropy: 2.3064
+  Offset 0x00000200 | entropy: 2.7025
+  Offset 0x00000300 | entropy: 0.7354
+  Offset 0x00000400 | entropy: 0.0000
+  Offset 0x00000500 | entropy: 0.0000
+  Offset 0x00000600 | entropy: 0.0000
+  Offset 0x00000700 | entropy: 0.0000
+  Offset 0x00000800 | entropy: 0.0000
+  Offset 0x00000900 | entropy: 0.0000
+  Offset 0x00000a00 | entropy: 0.0000
+  Offset 0x00000b00 | entropy: 0.0000
+  Offset 0x00000c00 | entropy: 0.0000
+  Offset 0x00000d00 | entropy: 0.0000
+  Offset 0x00000e00 | entropy: 0.0000
+  Offset 0x00000f00 | entropy: 0.0000
+  Offset 0x00001000 | entropy: 5.0586
+  Offset 0x00001100 | entropy: 5.2700
+  Offset 0x00001200 | entropy: 5.3049
+  Offset 0x00001300 | entropy: 5.2728
+  Offset 0x00001400 | entropy: 4.3107
+  Offset 0x00001500 | entropy: 3.3673
+  Offset 0x00001600 | entropy: 3.3281
+  Offset 0x00001700 | entropy: 4.4182
+  Offset 0x00001800 | entropy: 5.2315
+  Offset 0x00001900 | entropy: 5.0799
+  Offset 0x00001a00 | entropy: 5.4621
+  Offset 0x00001b00 | entropy: 5.8665
+  Offset 0x00001c00 | entropy: 5.0620
+  Offset 0x00001d00 | entropy: 4.9679
+  Offset 0x00001e00 | entropy: 5.3313
+  Offset 0x00001f00 | entropy: 5.3268
+  Offset 0x00002000 | entropy: 4.0858
+  Offset 0x00002100 | entropy: 4.8789
+  Offset 0x00002200 | entropy: 5.4404
+  Offset 0x00002300 | entropy: 5.1962
+  Offset 0x00002400 | entropy: 5.9276
+  Offset 0x00002500 | entropy: 5.5001
+  Offset 0x00002600 | entropy: 4.6621
+  Offset 0x00002700 | entropy: 4.5142
+  Offset 0x00002800 | entropy: 3.2518
+  Offset 0x00002900 | entropy: 3.2192
+  Offset 0x00002a00 | entropy: 5.1801
+  Offset 0x00002b00 | entropy: 4.8836
+  Offset 0x00002c00 | entropy: 4.9611
+  Offset 0x00002d00 | entropy: 4.8214
+  Offset 0x00002e00 | entropy: 5.0247
+  Offset 0x00002f00 | entropy: 4.6992
+  Offset 0x00003000 | entropy: 5.0390
+  Offset 0x00003100 | entropy: 5.1683
+  Offset 0x00003200 | entropy: 5.3331
+  Offset 0x00003300 | entropy: 5.3256
+  Offset 0x00003400 | entropy: 5.4693
+  Offset 0x00003500 | entropy: 5.3659
+  Offset 0x00003600 | entropy: 5.6182
+  Offset 0x00003700 | entropy: 5.3132
+  Offset 0x00003800 | entropy: 5.4727
+  Offset 0x00003900 | entropy: 5.1403
+  Offset 0x00003a00 | entropy: 5.0934
+  Offset 0x00003b00 | entropy: 5.1633
+  Offset 0x00003c00 | entropy: 5.3249
+  Offset 0x00003d00 | entropy: 5.0804
+  Offset 0x00003e00 | entropy: 4.7952
+  Offset 0x00003f00 | entropy: 5.0910
+  Offset 0x00004000 | entropy: 5.2959
+  Offset 0x00004100 | entropy: 5.2160
+  Offset 0x00004200 | entropy: 5.3079
+  Offset 0x00004300 | entropy: 5.0839
+  Offset 0x00004400 | entropy: 5.2608
+  Offset 0x00004500 | entropy: 5.4862
+  Offset 0x00004600 | entropy: 4.9875
+  Offset 0x00004700 | entropy: 5.1605
+  Offset 0x00004800 | entropy: 5.2507
+  Offset 0x00004900 | entropy: 5.2807
+  Offset 0x00004a00 | entropy: 4.8055
+  Offset 0x00004b00 | entropy: 5.5290
+  Offset 0x00004c00 | entropy: 5.2175
+  Offset 0x00004d00 | entropy: 5.2490
+  Offset 0x00004e00 | entropy: 5.4924
+  Offset 0x00004f00 | entropy: 5.8863
+  Offset 0x00005000 | entropy: 5.6068
+  Offset 0x00005100 | entropy: 5.9540
+  Offset 0x00005200 | entropy: 5.2375
+  Offset 0x00005300 | entropy: 5.7446
+  Offset 0x00005400 | entropy: 5.3249
+  Offset 0x00005500 | entropy: 5.4591
+  Offset 0x00005600 | entropy: 5.0880
+  Offset 0x00005700 | entropy: 5.5006
+  Offset 0x00005800 | entropy: 5.6677
+  Offset 0x00005900 | entropy: 5.6994
+  Offset 0x00005a00 | entropy: 5.6448
+  Offset 0x00005b00 | entropy: 5.2297
+  Offset 0x00005c00 | entropy: 5.3870
+  Offset 0x00005d00 | entropy: 4.4186
+  Offset 0x00005e00 | entropy: 5.9638
+  Offset 0x00005f00 | entropy: 5.8721
+  Offset 0x00006000 | entropy: 5.1979
+  Offset 0x00006100 | entropy: 5.3104
+  Offset 0x00006200 | entropy: 5.7059
+  Offset 0x00006300 | entropy: 5.6113
+  Offset 0x00006400 | entropy: 5.6908
+  Offset 0x00006500 | entropy: 5.7190
+  Offset 0x00006600 | entropy: 5.1246
+  Offset 0x00006700 | entropy: 5.2094
+  Offset 0x00006800 | entropy: 5.6289
+  Offset 0x00006900 | entropy: 5.8555
+  Offset 0x00006a00 | entropy: 4.8537
+  Offset 0x00006b00 | entropy: 5.7938
+  Offset 0x00006c00 | entropy: 5.8890
+  Offset 0x00006d00 | entropy: 5.2726
+  Offset 0x00006e00 | entropy: 5.2107
+  Offset 0x00006f00 | entropy: 4.9381
+  Offset 0x00007000 | entropy: 5.5368
+  Offset 0x00007100 | entropy: 5.8816
+  Offset 0x00007200 | entropy: 5.8180
+  Offset 0x00007300 | entropy: 5.7927
+  Offset 0x00007400 | entropy: 5.8765
+  Offset 0x00007500 | entropy: 5.9889
+  Offset 0x00007600 | entropy: 5.3878
+  Offset 0x00007700 | entropy: 5.4480
+  Offset 0x00007800 | entropy: 5.6667
+  Offset 0x00007900 | entropy: 5.3084
+  Offset 0x00007a00 | entropy: 5.3039
+  Offset 0x00007b00 | entropy: 4.9985
+  Offset 0x00007c00 | entropy: 4.7958
+  Offset 0x00007d00 | entropy: 4.9007
+  Offset 0x00007e00 | entropy: 5.7221
+  Offset 0x00007f00 | entropy: 5.5607
+  Offset 0x00008000 | entropy: 5.8630
+  Offset 0x00008100 | entropy: 5.7626
+  Offset 0x00008200 | entropy: 5.8977
+  Offset 0x00008300 | entropy: 5.8383
+  Offset 0x00008400 | entropy: 5.8328
+  Offset 0x00008500 | entropy: 5.3980
+  Offset 0x00008600 | entropy: 5.3377
+  Offset 0x00008700 | entropy: 5.5463
+  Offset 0x00008800 | entropy: 5.5064
+  Offset 0x00008900 | entropy: 5.5761
+  Offset 0x00008a00 | entropy: 5.0175
+  Offset 0x00008b00 | entropy: 4.8514
+  Offset 0x00008c00 | entropy: 5.4907
+  Offset 0x00008d00 | entropy: 5.6451
+  Offset 0x00008e00 | entropy: 5.2905
+  Offset 0x00008f00 | entropy: 5.1473
+  Offset 0x00009000 | entropy: 5.4147
+  Offset 0x00009100 | entropy: 5.5552
+  Offset 0x00009200 | entropy: 5.0598
+  Offset 0x00009300 | entropy: 5.4298
+  Offset 0x00009400 | entropy: 5.0307
+  Offset 0x00009500 | entropy: 5.6722
+  Offset 0x00009600 | entropy: 5.6458
+  Offset 0x00009700 | entropy: 5.5732
+  Offset 0x00009800 | entropy: 5.6412
+  Offset 0x00009900 | entropy: 5.3247
+  Offset 0x00009a00 | entropy: 5.4611
+  Offset 0x00009b00 | entropy: 5.5631
+  Offset 0x00009c00 | entropy: 5.2689
+  Offset 0x00009d00 | entropy: 5.2748
+  Offset 0x00009e00 | entropy: 5.7420
+  Offset 0x00009f00 | entropy: 5.4824
+  Offset 0x0000a000 | entropy: 5.1476
+  Offset 0x0000a100 | entropy: 4.9682
+  Offset 0x0000a200 | entropy: 5.4007
+  Offset 0x0000a300 | entropy: 5.2669
+  Offset 0x0000a400 | entropy: 4.9698
+  Offset 0x0000a500 | entropy: 5.5156
+  Offset 0x0000a600 | entropy: 5.4288
+  Offset 0x0000a700 | entropy: 5.4899
+  Offset 0x0000a800 | entropy: 5.2035
+  Offset 0x0000a900 | entropy: 5.1316
+  Offset 0x0000aa00 | entropy: 5.1373
+  Offset 0x0000ab00 | entropy: 5.1898
+  Offset 0x0000ac00 | entropy: 5.3488
+  Offset 0x0000ad00 | entropy: 5.1845
+  Offset 0x0000ae00 | entropy: 5.1524
+  Offset 0x0000af00 | entropy: 5.3536
+  Offset 0x0000b000 | entropy: 4.9521
+  Offset 0x0000b100 | entropy: 5.2485
+  Offset 0x0000b200 | entropy: 5.3301
+  Offset 0x0000b300 | entropy: 5.1270
+  Offset 0x0000b400 | entropy: 5.4742
+  Offset 0x0000b500 | entropy: 5.0368
+  Offset 0x0000b600 | entropy: 5.0428
+  Offset 0x0000b700 | entropy: 4.8399
+  Offset 0x0000b800 | entropy: 5.2059
+  Offset 0x0000b900 | entropy: 5.3182
+  Offset 0x0000ba00 | entropy: 5.1171
+  Offset 0x0000bb00 | entropy: 5.4130
+  Offset 0x0000bc00 | entropy: 5.2030
+  Offset 0x0000bd00 | entropy: 5.3725
+  Offset 0x0000be00 | entropy: 5.7415
+  Offset 0x0000bf00 | entropy: 5.1088
+  Offset 0x0000c000 | entropy: 5.6970
+  Offset 0x0000c100 | entropy: 4.8124
+  Offset 0x0000c200 | entropy: 4.4482
+  Offset 0x0000c300 | entropy: 5.3834
+  Offset 0x0000c400 | entropy: 5.5144
+  Offset 0x0000c500 | entropy: 5.5510
+  Offset 0x0000c600 | entropy: 5.5191
+  Offset 0x0000c700 | entropy: 5.5984
+  Offset 0x0000c800 | entropy: 5.0539
+  Offset 0x0000c900 | entropy: 5.4892
+  Offset 0x0000ca00 | entropy: 5.2347
+  Offset 0x0000cb00 | entropy: 5.4690
+  Offset 0x0000cc00 | entropy: 5.1115
+  Offset 0x0000cd00 | entropy: 4.9610
+  Offset 0x0000ce00 | entropy: 5.4479
+  Offset 0x0000cf00 | entropy: 4.6573
+  Offset 0x0000d000 | entropy: 5.4245
+  Offset 0x0000d100 | entropy: 5.3415
+  Offset 0x0000d200 | entropy: 5.6940
+  Offset 0x0000d300 | entropy: 5.5082
+  Offset 0x0000d400 | entropy: 5.2954
+  Offset 0x0000d500 | entropy: 5.3787
+  Offset 0x0000d600 | entropy: 5.6706
+  Offset 0x0000d700 | entropy: 5.0357
+  Offset 0x0000d800 | entropy: 4.9902
+  Offset 0x0000d900 | entropy: 5.5587
+  Offset 0x0000da00 | entropy: 5.4502
+  Offset 0x0000db00 | entropy: 5.5547
+  Offset 0x0000dc00 | entropy: 5.8760
+  Offset 0x0000dd00 | entropy: 5.5024
+  Offset 0x0000de00 | entropy: 5.3829
+  Offset 0x0000df00 | entropy: 5.4786
+  Offset 0x0000e000 | entropy: 5.2670
+  Offset 0x0000e100 | entropy: 5.5749
+  Offset 0x0000e200 | entropy: 5.5243
+  Offset 0x0000e300 | entropy: 5.4538
+  Offset 0x0000e400 | entropy: 5.0793
+  Offset 0x0000e500 | entropy: 5.1981
+  Offset 0x0000e600 | entropy: 5.3600
+  Offset 0x0000e700 | entropy: 5.4794
+  Offset 0x0000e800 | entropy: 5.6250
+  Offset 0x0000e900 | entropy: 5.3688
+  Offset 0x0000ea00 | entropy: 5.3111
+  Offset 0x0000eb00 | entropy: 5.3512
+  Offset 0x0000ec00 | entropy: 5.2088
+  Offset 0x0000ed00 | entropy: 5.2544
+  Offset 0x0000ee00 | entropy: 5.4760
+  Offset 0x0000ef00 | entropy: 5.5214
+  Offset 0x0000f000 | entropy: 5.1948
+  Offset 0x0000f100 | entropy: 5.3876
+  Offset 0x0000f200 | entropy: 5.7193
+  Offset 0x0000f300 | entropy: 4.3724
+  Offset 0x0000f400 | entropy: 4.6413
+  Offset 0x0000f500 | entropy: 4.8895
+  Offset 0x0000f600 | entropy: 5.5571
+  Offset 0x0000f700 | entropy: 5.5073
+  Offset 0x0000f800 | entropy: 4.9633
+  Offset 0x0000f900 | entropy: 5.2687
+  Offset 0x0000fa00 | entropy: 5.6531
+  Offset 0x0000fb00 | entropy: 5.3925
+  Offset 0x0000fc00 | entropy: 5.5872
+  Offset 0x0000fd00 | entropy: 5.5530
+  Offset 0x0000fe00 | entropy: 5.2987
+  Offset 0x0000ff00 | entropy: 5.2369
+  Offset 0x00010000 | entropy: 5.0639
+  Offset 0x00010100 | entropy: 5.4853
+  Offset 0x00010200 | entropy: 5.5172
+  Offset 0x00010300 | entropy: 5.4016
+  Offset 0x00010400 | entropy: 5.2467
+  Offset 0x00010500 | entropy: 5.4849
+  Offset 0x00010600 | entropy: 4.8652
+  Offset 0x00010700 | entropy: 5.5273
+  Offset 0x00010800 | entropy: 5.2386
+  Offset 0x00010900 | entropy: 5.2291
+  Offset 0x00010a00 | entropy: 5.4615
+  Offset 0x00010b00 | entropy: 5.3015
+  Offset 0x00010c00 | entropy: 5.4632
+  Offset 0x00010d00 | entropy: 5.5136
+  Offset 0x00010e00 | entropy: 5.4634
+  Offset 0x00010f00 | entropy: 5.4748
+  Offset 0x00011000 | entropy: 5.1581
+  Offset 0x00011100 | entropy: 5.4400
+  Offset 0x00011200 | entropy: 5.2727
+  Offset 0x00011300 | entropy: 5.3323
+  Offset 0x00011400 | entropy: 5.5712
+  Offset 0x00011500 | entropy: 5.6224
+  Offset 0x00011600 | entropy: 5.1623
+  Offset 0x00011700 | entropy: 4.9286
+  Offset 0x00011800 | entropy: 5.5044
+  Offset 0x00011900 | entropy: 4.9749
+  Offset 0x00011a00 | entropy: 5.6828
+  Offset 0x00011b00 | entropy: 5.3272
+  Offset 0x00011c00 | entropy: 5.1364
+  Offset 0x00011d00 | entropy: 5.4764
+  Offset 0x00011e00 | entropy: 5.4317
+  Offset 0x00011f00 | entropy: 5.3727
+  Offset 0x00012000 | entropy: 5.0921
+  Offset 0x00012100 | entropy: 5.5205
+  Offset 0x00012200 | entropy: 5.4962
+  Offset 0x00012300 | entropy: 5.4643
+  Offset 0x00012400 | entropy: 5.3420
+  Offset 0x00012500 | entropy: 5.4891
+  Offset 0x00012600 | entropy: 5.7648
+  Offset 0x00012700 | entropy: 5.7977
+  Offset 0x00012800 | entropy: 5.3628
+  Offset 0x00012900 | entropy: 5.1797
+  Offset 0x00012a00 | entropy: 5.6036
+  Offset 0x00012b00 | entropy: 4.8152
+  Offset 0x00012c00 | entropy: 4.9463
+  Offset 0x00012d00 | entropy: 4.9225
+  Offset 0x00012e00 | entropy: 4.8085
+  Offset 0x00012f00 | entropy: 5.5943
+  Offset 0x00013000 | entropy: 5.7568
+  Offset 0x00013100 | entropy: 5.5673
+  Offset 0x00013200 | entropy: 5.0707
+  Offset 0x00013300 | entropy: 5.0409
+  Offset 0x00013400 | entropy: 5.1743
+  Offset 0x00013500 | entropy: 5.0191
+  Offset 0x00013600 | entropy: 5.0764
+  Offset 0x00013700 | entropy: 5.1218
+  Offset 0x00013800 | entropy: 4.8239
+  Offset 0x00013900 | entropy: 5.5069
+  Offset 0x00013a00 | entropy: 5.3438
+  Offset 0x00013b00 | entropy: 5.2866
+  Offset 0x00013c00 | entropy: 5.0932
+  Offset 0x00013d00 | entropy: 5.5952
+  Offset 0x00013e00 | entropy: 5.1808
+  Offset 0x00013f00 | entropy: 5.1946
+  Offset 0x00014000 | entropy: 5.8788
+  Offset 0x00014100 | entropy: 5.1794
+  Offset 0x00014200 | entropy: 5.7083
+  Offset 0x00014300 | entropy: 5.5356
+  Offset 0x00014400 | entropy: 5.4026
+  Offset 0x00014500 | entropy: 5.4272
+  Offset 0x00014600 | entropy: 5.2452
+  Offset 0x00014700 | entropy: 5.5001
+  Offset 0x00014800 | entropy: 5.2649
+  Offset 0x00014900 | entropy: 5.7182
+  Offset 0x00014a00 | entropy: 5.3031
+  Offset 0x00014b00 | entropy: 5.2123
+  Offset 0x00014c00 | entropy: 5.5263
+  Offset 0x00014d00 | entropy: 5.4339
+  Offset 0x00014e00 | entropy: 5.1708
+  Offset 0x00014f00 | entropy: 5.4750
+  Offset 0x00015000 | entropy: 5.5257
+  Offset 0x00015100 | entropy: 5.4606
+  Offset 0x00015200 | entropy: 5.7709
+  Offset 0x00015300 | entropy: 5.8725
+  Offset 0x00015400 | entropy: 5.0176
+  Offset 0x00015500 | entropy: 4.6992
+  Offset 0x00015600 | entropy: 5.7198
+  Offset 0x00015700 | entropy: 4.9595
+  Offset 0x00015800 | entropy: 4.6805
+  Offset 0x00015900 | entropy: 4.8025
+  Offset 0x00015a00 | entropy: 5.0678
+  Offset 0x00015b00 | entropy: 5.3357
+  Offset 0x00015c00 | entropy: 5.2811
+  Offset 0x00015d00 | entropy: 4.7106
+  Offset 0x00015e00 | entropy: 5.3697
+  Offset 0x00015f00 | entropy: 5.6381
+  Offset 0x00016000 | entropy: 5.4146
+  Offset 0x00016100 | entropy: 5.8311
+  Offset 0x00016200 | entropy: 5.6733
+  Offset 0x00016300 | entropy: 5.0493
+  Offset 0x00016400 | entropy: 4.8848
+  Offset 0x00016500 | entropy: 4.9800
+  Offset 0x00016600 | entropy: 4.8498
+  Offset 0x00016700 | entropy: 5.6336
+  Offset 0x00016800 | entropy: 5.9264
+  Offset 0x00016900 | entropy: 5.5900
+  Offset 0x00016a00 | entropy: 4.8869
+  Offset 0x00016b00 | entropy: 5.4334
+  Offset 0x00016c00 | entropy: 5.9859
+  Offset 0x00016d00 | entropy: 5.2544
+  Offset 0x00016e00 | entropy: 5.3598
+  Offset 0x00016f00 | entropy: 4.9828
+  Offset 0x00017000 | entropy: 5.3797
+  Offset 0x00017100 | entropy: 5.1354
+  Offset 0x00017200 | entropy: 5.4337
+  Offset 0x00017300 | entropy: 5.4170
+  Offset 0x00017400 | entropy: 5.2297
+  Offset 0x00017500 | entropy: 5.6470
+  Offset 0x00017600 | entropy: 5.1130
+  Offset 0x00017700 | entropy: 5.2247
+  Offset 0x00017800 | entropy: 5.8632
+  Offset 0x00017900 | entropy: 5.1148
+  Offset 0x00017a00 | entropy: 5.6998
+  Offset 0x00017b00 | entropy: 5.5765
+  Offset 0x00017c00 | entropy: 5.7494
+  Offset 0x00017d00 | entropy: 5.1572
+  Offset 0x00017e00 | entropy: 5.3476
+  Offset 0x00017f00 | entropy: 5.9965
+  Offset 0x00018000 | entropy: 5.3746
+  Offset 0x00018100 | entropy: 5.6908
+  Offset 0x00018200 | entropy: 5.5313
+  Offset 0x00018300 | entropy: 5.1989
+  Offset 0x00018400 | entropy: 5.7316
+  Offset 0x00018500 | entropy: 5.4896
+  Offset 0x00018600 | entropy: 5.7426
+  Offset 0x00018700 | entropy: 5.3913
+  Offset 0x00018800 | entropy: 5.2173
+  Offset 0x00018900 | entropy: 6.0206
+  Offset 0x00018a00 | entropy: 5.6696
+  Offset 0x00018b00 | entropy: 5.6498
+  Offset 0x00018c00 | entropy: 5.6173
+  Offset 0x00018d00 | entropy: 5.1963
+  Offset 0x00018e00 | entropy: 5.5349
+  Offset 0x00018f00 | entropy: 5.6268
+  Offset 0x00019000 | entropy: 5.2959
+  Offset 0x00019100 | entropy: 5.4968
+  Offset 0x00019200 | entropy: 5.4338
+  Offset 0x00019300 | entropy: 5.4490
+  Offset 0x00019400 | entropy: 5.3751
+  Offset 0x00019500 | entropy: 5.3284
+  Offset 0x00019600 | entropy: 5.3315
+  Offset 0x00019700 | entropy: 4.6873
+  Offset 0x00019800 | entropy: 4.8096
+  Offset 0x00019900 | entropy: 5.4083
+  Offset 0x00019a00 | entropy: 5.3426
+  Offset 0x00019b00 | entropy: 4.8994
+  Offset 0x00019c00 | entropy: 4.9940
+  Offset 0x00019d00 | entropy: 5.6041
+  Offset 0x00019e00 | entropy: 5.5169
+  Offset 0x00019f00 | entropy: 5.5992
+  Offset 0x0001a000 | entropy: 5.0196
+  Offset 0x0001a100 | entropy: 4.9494
+  Offset 0x0001a200 | entropy: 5.5340
+  Offset 0x0001a300 | entropy: 5.6072
+  Offset 0x0001a400 | entropy: 5.8580
+  Offset 0x0001a500 | entropy: 5.5043
+  Offset 0x0001a600 | entropy: 5.2298
+  Offset 0x0001a700 | entropy: 5.1193
+  Offset 0x0001a800 | entropy: 5.0645
+  Offset 0x0001a900 | entropy: 5.1124
+  Offset 0x0001aa00 | entropy: 5.7559
+  Offset 0x0001ab00 | entropy: 5.6075
+  Offset 0x0001ac00 | entropy: 5.7747
+  Offset 0x0001ad00 | entropy: 5.2011
+  Offset 0x0001ae00 | entropy: 5.1455
+  Offset 0x0001af00 | entropy: 5.5974
+  Offset 0x0001b000 | entropy: 5.6022
+  Offset 0x0001b100 | entropy: 5.9579
+  Offset 0x0001b200 | entropy: 5.2158
+  Offset 0x0001b300 | entropy: 5.0623
+  Offset 0x0001b400 | entropy: 5.1173
+  Offset 0x0001b500 | entropy: 5.7771
+  Offset 0x0001b600 | entropy: 5.0880
+  Offset 0x0001b700 | entropy: 5.2579
+  Offset 0x0001b800 | entropy: 5.9792
+  Offset 0x0001b900 | entropy: 5.1516
+  Offset 0x0001ba00 | entropy: 5.6013
+  Offset 0x0001bb00 | entropy: 5.3794
+  Offset 0x0001bc00 | entropy: 4.8717
+  Offset 0x0001bd00 | entropy: 5.4370
+  Offset 0x0001be00 | entropy: 4.8827
+  Offset 0x0001bf00 | entropy: 5.1397
+  Offset 0x0001c000 | entropy: 5.4318
+  Offset 0x0001c100 | entropy: 5.4338
+  Offset 0x0001c200 | entropy: 5.3576
+  Offset 0x0001c300 | entropy: 5.8197
+  Offset 0x0001c400 | entropy: 5.8707
+  Offset 0x0001c500 | entropy: 5.1299
+  Offset 0x0001c600 | entropy: 4.7365
+  Offset 0x0001c700 | entropy: 5.4588
+  Offset 0x0001c800 | entropy: 4.9923
+  Offset 0x0001c900 | entropy: 4.8383
+  Offset 0x0001ca00 | entropy: 4.7971
+  Offset 0x0001cb00 | entropy: 5.0580
+  Offset 0x0001cc00 | entropy: 5.1425
+  Offset 0x0001cd00 | entropy: 5.2970
+  Offset 0x0001ce00 | entropy: 5.5629
+  Offset 0x0001cf00 | entropy: 5.3709
+  Offset 0x0001d000 | entropy: 5.5102
+  Offset 0x0001d100 | entropy: 5.6715
+  Offset 0x0001d200 | entropy: 5.0511
+  Offset 0x0001d300 | entropy: 4.9644
+  Offset 0x0001d400 | entropy: 4.9066
+  Offset 0x0001d500 | entropy: 4.6325
+  Offset 0x0001d600 | entropy: 5.8378
+  Offset 0x0001d700 | entropy: 5.8501
+  Offset 0x0001d800 | entropy: 5.3599
+  Offset 0x0001d900 | entropy: 4.9775
+  Offset 0x0001da00 | entropy: 5.8550
+  Offset 0x0001db00 | entropy: 5.7054
+  Offset 0x0001dc00 | entropy: 5.2413
+  Offset 0x0001dd00 | entropy: 5.1245
+  Offset 0x0001de00 | entropy: 5.1106
+  Offset 0x0001df00 | entropy: 4.5023
+  Offset 0x0001e000 | entropy: 5.1891
+  Offset 0x0001e100 | entropy: 5.8277
+  Offset 0x0001e200 | entropy: 5.3022
+  Offset 0x0001e300 | entropy: 5.3658
+  Offset 0x0001e400 | entropy: 5.4349
+  Offset 0x0001e500 | entropy: 5.5682
+  Offset 0x0001e600 | entropy: 5.5477
+  Offset 0x0001e700 | entropy: 5.4166
+  Offset 0x0001e800 | entropy: 5.3358
+  Offset 0x0001e900 | entropy: 5.4616
+  Offset 0x0001ea00 | entropy: 5.3565
+  Offset 0x0001eb00 | entropy: 5.4734
+  Offset 0x0001ec00 | entropy: 5.4578
+  Offset 0x0001ed00 | entropy: 5.7271
+  Offset 0x0001ee00 | entropy: 5.5983
+  Offset 0x0001ef00 | entropy: 5.2192
+  Offset 0x0001f000 | entropy: 4.6633
+  Offset 0x0001f100 | entropy: 4.8453
+  Offset 0x0001f200 | entropy: 5.0969
+  Offset 0x0001f300 | entropy: 5.0600
+  Offset 0x0001f400 | entropy: 5.4142
+  Offset 0x0001f500 | entropy: 5.6791
+  Offset 0x0001f600 | entropy: 5.3416
+  Offset 0x0001f700 | entropy: 5.6740
+  Offset 0x0001f800 | entropy: 5.7176
+  Offset 0x0001f900 | entropy: 5.4944
+  Offset 0x0001fa00 | entropy: 5.4764
+  Offset 0x0001fb00 | entropy: 4.9123
+  Offset 0x0001fc00 | entropy: 4.6904
+  Offset 0x0001fd00 | entropy: 5.6251
+  Offset 0x0001fe00 | entropy: 5.5868
+  Offset 0x0001ff00 | entropy: 5.6118
+  Offset 0x00020000 | entropy: 5.4953
+  Offset 0x00020100 | entropy: 5.2777
+  Offset 0x00020200 | entropy: 5.1371
+  Offset 0x00020300 | entropy: 5.3144
+  Offset 0x00020400 | entropy: 5.1588
+  Offset 0x00020500 | entropy: 5.3604
+  Offset 0x00020600 | entropy: 5.5614
+  Offset 0x00020700 | entropy: 4.8039
+  Offset 0x00020800 | entropy: 5.4587
+  Offset 0x00020900 | entropy: 4.7973
+  Offset 0x00020a00 | entropy: 5.3329
+  Offset 0x00020b00 | entropy: 5.1103
+  Offset 0x00020c00 | entropy: 5.2919
+  Offset 0x00020d00 | entropy: 5.2299
+  Offset 0x00020e00 | entropy: 5.0794
+  Offset 0x00020f00 | entropy: 5.1024
+  Offset 0x00021000 | entropy: 5.1783
+  Offset 0x00021100 | entropy: 5.5435
+  Offset 0x00021200 | entropy: 4.9511
+  Offset 0x00021300 | entropy: 5.4752
+  Offset 0x00021400 | entropy: 5.7799
+  Offset 0x00021500 | entropy: 5.2550
+  Offset 0x00021600 | entropy: 5.6995
+  Offset 0x00021700 | entropy: 5.7434
+  Offset 0x00021800 | entropy: 5.7987
+  Offset 0x00021900 | entropy: 5.4925
+  Offset 0x00021a00 | entropy: 5.3257
+  Offset 0x00021b00 | entropy: 5.4191
+  Offset 0x00021c00 | entropy: 5.5310
+  Offset 0x00021d00 | entropy: 4.9432
+  Offset 0x00021e00 | entropy: 5.5879
+  Offset 0x00021f00 | entropy: 5.8102
+  Offset 0x00022000 | entropy: 5.3337
+  Offset 0x00022100 | entropy: 5.6108
+  Offset 0x00022200 | entropy: 5.7704
+  Offset 0x00022300 | entropy: 5.6725
+  Offset 0x00022400 | entropy: 5.3755
+  Offset 0x00022500 | entropy: 5.4237
+  Offset 0x00022600 | entropy: 5.4648
+  Offset 0x00022700 | entropy: 5.5407
+  Offset 0x00022800 | entropy: 5.0135
+  Offset 0x00022900 | entropy: 5.0808
+  Offset 0x00022a00 | entropy: 5.1824
+  Offset 0x00022b00 | entropy: 5.2946
+  Offset 0x00022c00 | entropy: 5.3999
+  Offset 0x00022d00 | entropy: 5.5457
+  Offset 0x00022e00 | entropy: 4.9467
+  Offset 0x00022f00 | entropy: 5.1621
+  Offset 0x00023000 | entropy: 4.9526
+  Offset 0x00023100 | entropy: 3.9668
+  Offset 0x00023200 | entropy: 4.7917
+  Offset 0x00023300 | entropy: 5.0830
+  Offset 0x00023400 | entropy: 5.1482
+  Offset 0x00023500 | entropy: 5.2543
+  Offset 0x00023600 | entropy: 5.2649
+  Offset 0x00023700 | entropy: 5.1575
+  Offset 0x00023800 | entropy: 5.2809
+  Offset 0x00023900 | entropy: 5.2719
+  Offset 0x00023a00 | entropy: 5.3631
+  Offset 0x00023b00 | entropy: 5.2178
+  Offset 0x00023c00 | entropy: 5.4318
+  Offset 0x00023d00 | entropy: 5.3064
+  Offset 0x00023e00 | entropy: 5.1348
+  Offset 0x00023f00 | entropy: 5.3378
+  Offset 0x00024000 | entropy: 4.8816
+  Offset 0x00024100 | entropy: 4.7587
+  Offset 0x00024200 | entropy: 4.7240
+  Offset 0x00024300 | entropy: 5.0773
+  Offset 0x00024400 | entropy: 5.5517
+  Offset 0x00024500 | entropy: 4.9491
+  Offset 0x00024600 | entropy: 4.6396
+  Offset 0x00024700 | entropy: 4.4743
+  Offset 0x00024800 | entropy: 5.2869
+  Offset 0x00024900 | entropy: 5.6269
+  Offset 0x00024a00 | entropy: 5.4695
+  Offset 0x00024b00 | entropy: 5.2679
+  Offset 0x00024c00 | entropy: 4.5767
+  Offset 0x00024d00 | entropy: 5.0015
+  Offset 0x00024e00 | entropy: 5.1701
+  Offset 0x00024f00 | entropy: 5.0734
+  Offset 0x00025000 | entropy: 5.1129
+  Offset 0x00025100 | entropy: 5.3648
+  Offset 0x00025200 | entropy: 5.1778
+  Offset 0x00025300 | entropy: 5.2296
+  Offset 0x00025400 | entropy: 4.8491
+  Offset 0x00025500 | entropy: 4.8536
+  Offset 0x00025600 | entropy: 5.4222
+  Offset 0x00025700 | entropy: 5.0217
+  Offset 0x00025800 | entropy: 5.2779
+  Offset 0x00025900 | entropy: 5.1016
+  Offset 0x00025a00 | entropy: 5.3809
+  Offset 0x00025b00 | entropy: 5.2956
+  Offset 0x00025c00 | entropy: 5.3126
+  Offset 0x00025d00 | entropy: 5.1675
+  Offset 0x00025e00 | entropy: 5.2229
+  Offset 0x00025f00 | entropy: 5.6839
+  Offset 0x00026000 | entropy: 4.9993
+  Offset 0x00026100 | entropy: 4.9930
+  Offset 0x00026200 | entropy: 5.5601
+  Offset 0x00026300 | entropy: 5.0093
+  Offset 0x00026400 | entropy: 5.5184
+  Offset 0x00026500 | entropy: 5.1966
+  Offset 0x00026600 | entropy: 4.9116
+  Offset 0x00026700 | entropy: 5.4620
+  Offset 0x00026800 | entropy: 5.3698
+  Offset 0x00026900 | entropy: 5.2662
+  Offset 0x00026a00 | entropy: 4.8128
+  Offset 0x00026b00 | entropy: 5.2365
+  Offset 0x00026c00 | entropy: 5.6408
+  Offset 0x00026d00 | entropy: 5.1899
+  Offset 0x00026e00 | entropy: 5.2259
+  Offset 0x00026f00 | entropy: 5.1811
+  Offset 0x00027000 | entropy: 5.2393
+  Offset 0x00027100 | entropy: 5.2449
+  Offset 0x00027200 | entropy: 5.3045
+  Offset 0x00027300 | entropy: 5.6488
+  Offset 0x00027400 | entropy: 4.0376
+  Offset 0x00027500 | entropy: 4.9790
+  Offset 0x00027600 | entropy: 3.9163
+  Offset 0x00027700 | entropy: 3.6000
+  Offset 0x00027800 | entropy: 0.0000
+  Offset 0x00027900 | entropy: 0.0000
+  Offset 0x00027a00 | entropy: 0.0000
+  Offset 0x00027b00 | entropy: 0.0000
+  Offset 0x00027c00 | entropy: 0.0000
+  Offset 0x00027d00 | entropy: 0.0000
+  Offset 0x00027e00 | entropy: 0.0000
+  Offset 0x00027f00 | entropy: 0.0000
+  Offset 0x00028000 | entropy: 0.1763
+  Offset 0x00028100 | entropy: 0.0000
+  Offset 0x00028200 | entropy: 0.0000
+  Offset 0x00028300 | entropy: 0.0000
+  Offset 0x00028400 | entropy: 0.0000
+  Offset 0x00028500 | entropy: 0.0000
+  Offset 0x00028600 | entropy: 0.0000
+  Offset 0x00028700 | entropy: 0.0000
+  Offset 0x00028800 | entropy: 0.0000
+  Offset 0x00028900 | entropy: 0.0000
+  Offset 0x00028a00 | entropy: 0.0000
+  Offset 0x00028b00 | entropy: 0.0000
+  Offset 0x00028c00 | entropy: 0.0000
+  Offset 0x00028d00 | entropy: 0.0000
+  Offset 0x00028e00 | entropy: 0.0000
+  Offset 0x00028f00 | entropy: 0.0000
+  Offset 0x00029000 | entropy: 2.9913
+  Offset 0x00029100 | entropy: 2.6538
+  Offset 0x00029200 | entropy: 2.9101
+  Offset 0x00029300 | entropy: 2.7353
+  Offset 0x00029400 | entropy: 3.0579
+  Offset 0x00029500 | entropy: 3.0954
+  Offset 0x00029600 | entropy: 3.0381
+  Offset 0x00029700 | entropy: 2.1371
+  Offset 0x00029800 | entropy: 1.8955
+  Offset 0x00029900 | entropy: 2.3392
+  Offset 0x00029a00 | entropy: 2.2257
+  Offset 0x00029b00 | entropy: 2.3480
+  Offset 0x00029c00 | entropy: 2.3490
+  Offset 0x00029d00 | entropy: 2.1372
+  Offset 0x00029e00 | entropy: 2.0803
+  Offset 0x00029f00 | entropy: 2.0963
+  Offset 0x0002a000 | entropy: 1.9711
+  Offset 0x0002a100 | entropy: 2.0760
+  Offset 0x0002a200 | entropy: 2.1783
+  Offset 0x0002a300 | entropy: 2.1344
+  Offset 0x0002a400 | entropy: 2.4637
+  Offset 0x0002a500 | entropy: 2.8566
+  Offset 0x0002a600 | entropy: 3.9874
+  Offset 0x0002a700 | entropy: 4.2521
+  Offset 0x0002a800 | entropy: 5.0700
+  Offset 0x0002a900 | entropy: 2.7558
+  Offset 0x0002aa00 | entropy: 4.1114
+  Offset 0x0002ab00 | entropy: 4.2522
+  Offset 0x0002ac00 | entropy: 4.7360
+  Offset 0x0002ad00 | entropy: 3.7091
+  Offset 0x0002ae00 | entropy: 3.8904
+  Offset 0x0002af00 | entropy: 4.5066
+  Offset 0x0002b000 | entropy: 3.3696
+  Offset 0x0002b100 | entropy: 4.0663
+  Offset 0x0002b200 | entropy: 4.9561
+  Offset 0x0002b300 | entropy: 2.9178
+  Offset 0x0002b400 | entropy: 2.7324
+  Offset 0x0002b500 | entropy: 2.7939
+  Offset 0x0002b600 | entropy: 2.8611
+  Offset 0x0002b700 | entropy: 2.8538
+  Offset 0x0002b800 | entropy: 3.0874
+  Offset 0x0002b900 | entropy: 2.7723
+  Offset 0x0002ba00 | entropy: 3.4453
+  Offset 0x0002bb00 | entropy: 4.0606
+  Offset 0x0002bc00 | entropy: 4.9010
+  Offset 0x0002bd00 | entropy: 7.1228
+  Offset 0x0002be00 | entropy: 7.1672
+  Offset 0x0002bf00 | entropy: 7.1256
+  Offset 0x0002c000 | entropy: 7.1032
+  Offset 0x0002c100 | entropy: 7.1965
+  Offset 0x0002c200 | entropy: 7.2377 [ENCRYPTED/COMPRESSED]
+  Offset 0x0002c300 | entropy: 7.1887
+  Offset 0x0002c400 | entropy: 7.1582
+  Offset 0x0002c500 | entropy: 7.1433
+  Offset 0x0002c600 | entropy: 7.0912
+  Offset 0x0002c700 | entropy: 7.1721
+  Offset 0x0002c800 | entropy: 7.1835
+  Offset 0x0002c900 | entropy: 7.0992
+  Offset 0x0002ca00 | entropy: 7.0485
+  Offset 0x0002cb00 | entropy: 7.2115 [ENCRYPTED/COMPRESSED]
+  Offset 0x0002cc00 | entropy: 7.1169
+  Offset 0x0002cd00 | entropy: 7.1422
+  Offset 0x0002ce00 | entropy: 7.1835
+  Offset 0x0002cf00 | entropy: 7.0992
+  Offset 0x0002d000 | entropy: 7.1489
+  Offset 0x0002d100 | entropy: 7.1936
+  Offset 0x0002d200 | entropy: 7.1687
+  Offset 0x0002d300 | entropy: 7.2265 [ENCRYPTED/COMPRESSED]
+  Offset 0x0002d400 | entropy: 7.2342 [ENCRYPTED/COMPRESSED]
+  Offset 0x0002d500 | entropy: 7.1638
+  Offset 0x0002d600 | entropy: 7.1809
+  Offset 0x0002d700 | entropy: 7.1233
+  Offset 0x0002d800 | entropy: 7.1271
+  Offset 0x0002d900 | entropy: 4.2275
+  Offset 0x0002da00 | entropy: 5.3963
+  Offset 0x0002db00 | entropy: 7.1980
+  Offset 0x0002dc00 | entropy: 7.1760
+  Offset 0x0002dd00 | entropy: 6.5148
+  Offset 0x0002de00 | entropy: 3.0199
+  Offset 0x0002df00 | entropy: 3.0268
+  Offset 0x0002e000 | entropy: 3.8107
+  Offset 0x0002e100 | entropy: 5.4555
+  Offset 0x0002e200 | entropy: 3.9543
+  Offset 0x0002e300 | entropy: 2.0997
+  Offset 0x0002e400 | entropy: 1.7716
+  Offset 0x0002e500 | entropy: 3.0269
+  Offset 0x0002e600 | entropy: 4.0354
+  Offset 0x0002e700 | entropy: 4.9049
+  Offset 0x0002e800 | entropy: 4.5213
+  Offset 0x0002e900 | entropy: 4.8172
+  Offset 0x0002ea00 | entropy: 4.2154
+  Offset 0x0002eb00 | entropy: 4.7249
+  Offset 0x0002ec00 | entropy: 4.6731
+  Offset 0x0002ed00 | entropy: 5.3625
+  Offset 0x0002ee00 | entropy: 3.9296
+  Offset 0x0002ef00 | entropy: 4.2315
+  Offset 0x0002f000 | entropy: 4.4349
+  Offset 0x0002f100 | entropy: 3.9398
+  Offset 0x0002f200 | entropy: 3.7598
+  Offset 0x0002f300 | entropy: 3.7208
+  Offset 0x0002f400 | entropy: 4.5239
+  Offset 0x0002f500 | entropy: 4.6236
+  Offset 0x0002f600 | entropy: 4.9531
+  Offset 0x0002f700 | entropy: 4.9747
+  Offset 0x0002f800 | entropy: 4.8287
+  Offset 0x0002f900 | entropy: 4.8531
+  Offset 0x0002fa00 | entropy: 4.6301
+  Offset 0x0002fb00 | entropy: 4.8205
+  Offset 0x0002fc00 | entropy: 4.7069
+  Offset 0x0002fd00 | entropy: 4.9260
+  Offset 0x0002fe00 | entropy: 4.9702
+  Offset 0x0002ff00 | entropy: 5.1311
+  Offset 0x00030000 | entropy: 4.3400
+  Offset 0x00030100 | entropy: 4.7286
+  Offset 0x00030200 | entropy: 3.5887
+  Offset 0x00030300 | entropy: 3.0260
+  Offset 0x00030400 | entropy: 2.2398
+  Offset 0x00030500 | entropy: 4.1891
+  Offset 0x00030600 | entropy: 4.8877
+  Offset 0x00030700 | entropy: 2.2167
+  Offset 0x00030800 | entropy: 0.0000
+  Offset 0x00030900 | entropy: 2.0106
+  Offset 0x00030a00 | entropy: 3.0106
+  Offset 0x00030b00 | entropy: 3.0093
+  Offset 0x00030c00 | entropy: 3.0616
+  Offset 0x00030d00 | entropy: 2.5924
+  Offset 0x00030e00 | entropy: 2.2964
+  Offset 0x00030f00 | entropy: 2.2926
+  Offset 0x00031000 | entropy: 2.3355
+  Offset 0x00031100 | entropy: 2.1852
+  Offset 0x00031200 | entropy: 2.1376
+  Offset 0x00031300 | entropy: 2.0754
+  Offset 0x00031400 | entropy: 2.0774
+  Offset 0x00031500 | entropy: 2.0416
+  Offset 0x00031600 | entropy: 1.9838
+  Offset 0x00031700 | entropy: 2.3838
+  Offset 0x00031800 | entropy: 2.6230
+  Offset 0x00031900 | entropy: 4.9293
+  Offset 0x00031a00 | entropy: 5.0017
+  Offset 0x00031b00 | entropy: 4.9621
+  Offset 0x00031c00 | entropy: 5.0355
+  Offset 0x00031d00 | entropy: 4.9541
+  Offset 0x00031e00 | entropy: 4.8567
+  Offset 0x00031f00 | entropy: 4.8588
+  Offset 0x00032000 | entropy: 4.8536
+  Offset 0x00032100 | entropy: 4.1435
+  Offset 0x00032200 | entropy: 4.2169
+  Offset 0x00032300 | entropy: 4.7544
+  Offset 0x00032400 | entropy: 4.6703
+  Offset 0x00032500 | entropy: 4.7770
+  Offset 0x00032600 | entropy: 4.8142
+  Offset 0x00032700 | entropy: 4.6399
+  Offset 0x00032800 | entropy: 4.7152
+  Offset 0x00032900 | entropy: 4.7446
+  Offset 0x00032a00 | entropy: 4.8713
+  Offset 0x00032b00 | entropy: 4.8612
+  Offset 0x00032c00 | entropy: 4.5649
+  Offset 0x00032d00 | entropy: 4.7141
+  Offset 0x00032e00 | entropy: 4.7090
+  Offset 0x00032f00 | entropy: 4.1735
+  Offset 0x00033000 | entropy: 4.1271
+  Offset 0x00033100 | entropy: 4.1641
+  Offset 0x00033200 | entropy: 4.1559
+  Offset 0x00033300 | entropy: 4.1997
+  Offset 0x00033400 | entropy: 4.1299
+  Offset 0x00033500 | entropy: 4.8503
+  Offset 0x00033600 | entropy: 2.6896
+  Offset 0x00033700 | entropy: 0.0000
+  Offset 0x00033800 | entropy: 0.0000
+  Offset 0x00033900 | entropy: 0.0000
+  Offset 0x00033a00 | entropy: 0.0000
+  Offset 0x00033b00 | entropy: 0.0000
+  Offset 0x00033c00 | entropy: 0.0000
+  Offset 0x00033d00 | entropy: 0.0000
+  Offset 0x00033e00 | entropy: 0.0000
+  Offset 0x00033f00 | entropy: 0.0000
+  Offset 0x00034000 | entropy: 2.5420
+  Offset 0x00034100 | entropy: 2.7977
+  Offset 0x00034200 | entropy: 0.4950
+  Offset 0x00034300 | entropy: 2.8078
+  Offset 0x00034400 | entropy: 1.4260
+  Offset 0x00034500 | entropy: 1.1686
+  Offset 0x00034600 | entropy: 0.7098
+  Offset 0x00034700 | entropy: 0.0000
+  Offset 0x00034800 | entropy: 0.0369
+  Offset 0x00034900 | entropy: 0.0000
+  Offset 0x00034a00 | entropy: 2.1387
+  Offset 0x00034b00 | entropy: 3.3652
+  Offset 0x00034c00 | entropy: 0.1161
+  Offset 0x00034d00 | entropy: 0.0000
+  Offset 0x00034e00 | entropy: 0.0000
+  Offset 0x00034f00 | entropy: 0.0000
+  Offset 0x00035000 | entropy: 3.9915
+  Offset 0x00035100 | entropy: 4.0137
+  Offset 0x00035200 | entropy: 4.0796
+  Offset 0x00035300 | entropy: 4.1779
+  Offset 0x00035400 | entropy: 4.1275
+  Offset 0x00035500 | entropy: 4.1422
+  Offset 0x00035600 | entropy: 4.1710
+  Offset 0x00035700 | entropy: 4.1042
+  Offset 0x00035800 | entropy: 4.0582
+  Offset 0x00035900 | entropy: 4.1868
+  Offset 0x00035a00 | entropy: 4.3468
+  Offset 0x00035b00 | entropy: 4.6096
+  Offset 0x00035c00 | entropy: 4.4481
+  Offset 0x00035d00 | entropy: 4.3689
+  Offset 0x00035e00 | entropy: 4.2568
+  Offset 0x00035f00 | entropy: 4.1732
+  Offset 0x00036000 | entropy: 4.4263
+  Offset 0x00036100 | entropy: 4.1144
+  Offset 0x00036200 | entropy: 0.5528
+  Offset 0x00036300 | entropy: 0.0000
+  Offset 0x00036400 | entropy: 0.0000
+  Offset 0x00036500 | entropy: 0.0000
+  Offset 0x00036600 | entropy: 0.0000
+  Offset 0x00036700 | entropy: 0.0000
+  Offset 0x00036800 | entropy: 0.0000
+  Offset 0x00036900 | entropy: 0.0000
+  Offset 0x00036a00 | entropy: 0.0000
+  Offset 0x00036b00 | entropy: 0.0000
+  Offset 0x00036c00 | entropy: 0.0000
+  Offset 0x00036d00 | entropy: 0.0000
+  Offset 0x00036e00 | entropy: 0.0000
+  Offset 0x00036f00 | entropy: 0.0000
+  Offset 0x00037000 | entropy: 2.3548
+  Offset 0x00037100 | entropy: 0.0000
+  Offset 0x00037200 | entropy: 0.0000
+  Offset 0x00037300 | entropy: 0.0000
+  Offset 0x00037400 | entropy: 0.0000
+  Offset 0x00037500 | entropy: 0.0000
+  Offset 0x00037600 | entropy: 0.0000
+  Offset 0x00037700 | entropy: 0.0000
+  Offset 0x00037800 | entropy: 0.0000
+  Offset 0x00037900 | entropy: 0.0000
+  Offset 0x00037a00 | entropy: 0.0000
+  Offset 0x00037b00 | entropy: 0.0000
+  Offset 0x00037c00 | entropy: 0.0000
+  Offset 0x00037d00 | entropy: 0.0000
+  Offset 0x00037e00 | entropy: 0.0000
+  Offset 0x00037f00 | entropy: 0.0000
+  Offset 0x00038000 | entropy: 2.5637
+  Offset 0x00038100 | entropy: 2.2998
+  Offset 0x00038200 | entropy: 1.3898
+  Offset 0x00038300 | entropy: 1.3308
+  Offset 0x00038400 | entropy: 1.9185
+  Offset 0x00038500 | entropy: 2.4619
+  Offset 0x00038600 | entropy: 2.8085
+  Offset 0x00038700 | entropy: 4.9321
+  Offset 0x00038800 | entropy: 4.8880
+  Offset 0x00038900 | entropy: 4.2837
+  Offset 0x00038a00 | entropy: 4.6289
+  Offset 0x00038b00 | entropy: 4.9486
+  Offset 0x00038c00 | entropy: 3.2564
+  Offset 0x00038d00 | entropy: 2.3600
+  Offset 0x00038e00 | entropy: 4.0410
+  Offset 0x00038f00 | entropy: 3.2290
+  Offset 0x00039000 | entropy: 2.8794
+  Offset 0x00039100 | entropy: 1.4697
+  Offset 0x00039200 | entropy: 1.9572
+  Offset 0x00039300 | entropy: 3.2725
+  Offset 0x00039400 | entropy: 3.3122
+  Offset 0x00039500 | entropy: 2.4874
+  Offset 0x00039600 | entropy: 3.4776
+  Offset 0x00039700 | entropy: 2.6520
+  Offset 0x00039800 | entropy: 3.5039
+  Offset 0x00039900 | entropy: 5.7690
+  Offset 0x00039a00 | entropy: 5.6545
+  Offset 0x00039b00 | entropy: 5.3386
+  Offset 0x00039c00 | entropy: 4.9096
+  Offset 0x00039d00 | entropy: 0.2866
+  Offset 0x00039e00 | entropy: 3.8630
+  Offset 0x00039f00 | entropy: 5.2616
+  Offset 0x0003a000 | entropy: 4.9916
+  Offset 0x0003a100 | entropy: 5.1427
+  Offset 0x0003a200 | entropy: 4.6110
+  Offset 0x0003a300 | entropy: 4.4543
+  Offset 0x0003a400 | entropy: 4.3476
+  Offset 0x0003a500 | entropy: 0.8842
+  Offset 0x0003a600 | entropy: 1.8313
+  Offset 0x0003a700 | entropy: 3.8046
+  Offset 0x0003a800 | entropy: 5.6951
+  Offset 0x0003a900 | entropy: 5.4159
+  Offset 0x0003aa00 | entropy: 4.9033
+  Offset 0x0003ab00 | entropy: 3.3630
+  Offset 0x0003ac00 | entropy: 5.1879
+  Offset 0x0003ad00 | entropy: 5.2182
+  Offset 0x0003ae00 | entropy: 4.8932
+  Offset 0x0003af00 | entropy: 2.6943
+  Offset 0x0003b000 | entropy: 5.1041
+  Offset 0x0003b100 | entropy: 5.5500
+  Offset 0x0003b200 | entropy: 5.3369
+  Offset 0x0003b300 | entropy: 4.6942
+  Offset 0x0003b400 | entropy: 3.1313
+  Offset 0x0003b500 | entropy: 5.4815
+  Offset 0x0003b600 | entropy: 3.3809
+  Offset 0x0003b700 | entropy: 5.4991
+  Offset 0x0003b800 | entropy: 2.6078
+  Offset 0x0003b900 | entropy: 0.0000
+  Offset 0x0003ba00 | entropy: 0.0000
+  Offset 0x0003bb00 | entropy: 4.9971
+  Offset 0x0003bc00 | entropy: 5.0413
+  Offset 0x0003bd00 | entropy: 4.0590
+  Offset 0x0003be00 | entropy: 6.9251
+  Offset 0x0003bf00 | entropy: 7.1292
+  Offset 0x0003c000 | entropy: 7.1726
+  Offset 0x0003c100 | entropy: 7.1960
+  Offset 0x0003c200 | entropy: 7.1092
+  Offset 0x0003c300 | entropy: 7.2083 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003c400 | entropy: 7.0942
+  Offset 0x0003c500 | entropy: 7.1380
+  Offset 0x0003c600 | entropy: 7.1342
+  Offset 0x0003c700 | entropy: 7.1579
+  Offset 0x0003c800 | entropy: 7.1539
+  Offset 0x0003c900 | entropy: 7.0623
+  Offset 0x0003ca00 | entropy: 7.1429
+  Offset 0x0003cb00 | entropy: 7.1653
+  Offset 0x0003cc00 | entropy: 7.1131
+  Offset 0x0003cd00 | entropy: 7.2187 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003ce00 | entropy: 7.1375
+  Offset 0x0003cf00 | entropy: 7.2068 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003d000 | entropy: 7.1566
+  Offset 0x0003d100 | entropy: 7.1296
+  Offset 0x0003d200 | entropy: 7.0911
+  Offset 0x0003d300 | entropy: 7.1878
+  Offset 0x0003d400 | entropy: 7.1513
+  Offset 0x0003d500 | entropy: 7.2542 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003d600 | entropy: 7.1618
+  Offset 0x0003d700 | entropy: 7.1839
+  Offset 0x0003d800 | entropy: 7.1507
+  Offset 0x0003d900 | entropy: 7.0599
+  Offset 0x0003da00 | entropy: 7.1452
+  Offset 0x0003db00 | entropy: 7.0351
+  Offset 0x0003dc00 | entropy: 7.1619
+  Offset 0x0003dd00 | entropy: 7.1144
+  Offset 0x0003de00 | entropy: 7.0786
+  Offset 0x0003df00 | entropy: 7.1021
+  Offset 0x0003e000 | entropy: 7.1500
+  Offset 0x0003e100 | entropy: 7.2004 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003e200 | entropy: 7.1119
+  Offset 0x0003e300 | entropy: 7.1769
+  Offset 0x0003e400 | entropy: 7.1845
+  Offset 0x0003e500 | entropy: 7.2128 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003e600 | entropy: 7.0993
+  Offset 0x0003e700 | entropy: 7.1590
+  Offset 0x0003e800 | entropy: 7.1635
+  Offset 0x0003e900 | entropy: 7.0944
+  Offset 0x0003ea00 | entropy: 7.1764
+  Offset 0x0003eb00 | entropy: 7.0598
+  Offset 0x0003ec00 | entropy: 7.2396 [ENCRYPTED/COMPRESSED]
+  Offset 0x0003ed00 | entropy: 6.9821
+  Offset 0x0003ee00 | entropy: 7.0680
+  Offset 0x0003ef00 | entropy: 7.1153
+  Offset 0x0003f000 | entropy: 7.0006
+  Offset 0x0003f100 | entropy: 7.0470
+  Offset 0x0003f200 | entropy: 7.0496
+  Offset 0x0003f300 | entropy: 7.0105
+  Offset 0x0003f400 | entropy: 6.9206
+  Offset 0x0003f500 | entropy: 6.9489
+  Offset 0x0003f600 | entropy: 6.9420
+  Offset 0x0003f700 | entropy: 6.8731
+  Offset 0x0003f800 | entropy: 7.0872
+  Offset 0x0003f900 | entropy: 6.9869
+  Offset 0x0003fa00 | entropy: 7.0331
+  Offset 0x0003fb00 | entropy: 6.9469
+  Offset 0x0003fc00 | entropy: 7.0607
+  Offset 0x0003fd00 | entropy: 7.0368
+  Offset 0x0003fe00 | entropy: 7.0359
+  Offset 0x0003ff00 | entropy: 7.0627
+  Offset 0x00040000 | entropy: 7.0236
+  Offset 0x00040100 | entropy: 7.0729
+  Offset 0x00040200 | entropy: 7.1854
+  Offset 0x00040300 | entropy: 7.0674
+  Offset 0x00040400 | entropy: 7.0209
+  Offset 0x00040500 | entropy: 7.1312
+  Offset 0x00040600 | entropy: 6.9681
+  Offset 0x00040700 | entropy: 6.9215
+  Offset 0x00040800 | entropy: 7.0518
+  Offset 0x00040900 | entropy: 7.0341
+  Offset 0x00040a00 | entropy: 6.9099
+  Offset 0x00040b00 | entropy: 7.0823
+  Offset 0x00040c00 | entropy: 7.1135
+  Offset 0x00040d00 | entropy: 7.1242
+  Offset 0x00040e00 | entropy: 7.1017
+  Offset 0x00040f00 | entropy: 7.0611
+  Offset 0x00041000 | entropy: 7.0499
+  Offset 0x00041100 | entropy: 7.0437
+  Offset 0x00041200 | entropy: 7.0661
+  Offset 0x00041300 | entropy: 7.0641
+  Offset 0x00041400 | entropy: 7.0564
+  Offset 0x00041500 | entropy: 6.9431
+  Offset 0x00041600 | entropy: 7.0646
+  Offset 0x00041700 | entropy: 7.0364
+  Offset 0x00041800 | entropy: 7.0451
+  Offset 0x00041900 | entropy: 7.1497
+  Offset 0x00041a00 | entropy: 7.0529
+  Offset 0x00041b00 | entropy: 7.1234
+  Offset 0x00041c00 | entropy: 7.2250 [ENCRYPTED/COMPRESSED]
+  Offset 0x00041d00 | entropy: 7.1519
+  Offset 0x00041e00 | entropy: 7.1545
+  Offset 0x00041f00 | entropy: 7.1243
+  Offset 0x00042000 | entropy: 7.0720
+  Offset 0x00042100 | entropy: 7.0178
+  Offset 0x00042200 | entropy: 7.0525
+  Offset 0x00042300 | entropy: 7.0849
+  Offset 0x00042400 | entropy: 7.1028
+  Offset 0x00042500 | entropy: 7.0637
+  Offset 0x00042600 | entropy: 7.0368
+  Offset 0x00042700 | entropy: 7.1217
+  Offset 0x00042800 | entropy: 7.1764
+  Offset 0x00042900 | entropy: 7.1564
+  Offset 0x00042a00 | entropy: 7.0720
+  Offset 0x00042b00 | entropy: 7.0477
+  Offset 0x00042c00 | entropy: 7.1077
+  Offset 0x00042d00 | entropy: 6.9379
+  Offset 0x00042e00 | entropy: 7.0334
+  Offset 0x00042f00 | entropy: 7.1580
+  Offset 0x00043000 | entropy: 7.0652
+  Offset 0x00043100 | entropy: 7.0058
+  Offset 0x00043200 | entropy: 7.1096
+  Offset 0x00043300 | entropy: 7.0437
+  Offset 0x00043400 | entropy: 7.2028 [ENCRYPTED/COMPRESSED]
+  Offset 0x00043500 | entropy: 7.0663
+  Offset 0x00043600 | entropy: 7.1981
+  Offset 0x00043700 | entropy: 7.0614
+  Offset 0x00043800 | entropy: 7.0914
+  Offset 0x00043900 | entropy: 7.1894
+  Offset 0x00043a00 | entropy: 7.1575
+  Offset 0x00043b00 | entropy: 7.1024
+  Offset 0x00043c00 | entropy: 7.1530
+  Offset 0x00043d00 | entropy: 7.2141 [ENCRYPTED/COMPRESSED]
+  Offset 0x00043e00 | entropy: 7.0314
+  Offset 0x00043f00 | entropy: 7.0631
+  Offset 0x00044000 | entropy: 6.9477
+  Offset 0x00044100 | entropy: 7.1050
+  Offset 0x00044200 | entropy: 7.1144
+  Offset 0x00044300 | entropy: 7.1247
+  Offset 0x00044400 | entropy: 7.0872
+  Offset 0x00044500 | entropy: 7.0431
+  Offset 0x00044600 | entropy: 7.1522
+  Offset 0x00044700 | entropy: 7.0423
+  Offset 0x00044800 | entropy: 7.1462
+  Offset 0x00044900 | entropy: 7.0422
+  Offset 0x00044a00 | entropy: 7.0325
+  Offset 0x00044b00 | entropy: 7.0813
+  Offset 0x00044c00 | entropy: 7.0883
+  Offset 0x00044d00 | entropy: 7.1501
+  Offset 0x00044e00 | entropy: 7.0880
+  Offset 0x00044f00 | entropy: 7.1716
+  Offset 0x00045000 | entropy: 7.0236
+  Offset 0x00045100 | entropy: 7.1092
+  Offset 0x00045200 | entropy: 7.1467
+  Offset 0x00045300 | entropy: 7.1823
+  Offset 0x00045400 | entropy: 7.1675
+  Offset 0x00045500 | entropy: 7.0666
+  Offset 0x00045600 | entropy: 7.0091
+  Offset 0x00045700 | entropy: 7.2645 [ENCRYPTED/COMPRESSED]
+  Offset 0x00045800 | entropy: 7.0931
+  Offset 0x00045900 | entropy: 7.1073
+  Offset 0x00045a00 | entropy: 7.2014 [ENCRYPTED/COMPRESSED]
+  Offset 0x00045b00 | entropy: 7.1146
+  Offset 0x00045c00 | entropy: 7.1940
+  Offset 0x00045d00 | entropy: 7.0158
+  Offset 0x00045e00 | entropy: 7.0363
+  Offset 0x00045f00 | entropy: 7.0147
+  Offset 0x00046000 | entropy: 7.1266
+  Offset 0x00046100 | entropy: 7.0005
+  Offset 0x00046200 | entropy: 7.0792
+  Offset 0x00046300 | entropy: 7.1507
+  Offset 0x00046400 | entropy: 7.0960
+  Offset 0x00046500 | entropy: 7.0036
+  Offset 0x00046600 | entropy: 7.1497
+  Offset 0x00046700 | entropy: 7.1262
+  Offset 0x00046800 | entropy: 7.1594
+  Offset 0x00046900 | entropy: 6.9971
+  Offset 0x00046a00 | entropy: 6.9930
+  Offset 0x00046b00 | entropy: 7.0232
+  Offset 0x00046c00 | entropy: 7.0722
+  Offset 0x00046d00 | entropy: 7.1037
+  Offset 0x00046e00 | entropy: 7.0971
+  Offset 0x00046f00 | entropy: 7.1404
+  Offset 0x00047000 | entropy: 7.1618
+  Offset 0x00047100 | entropy: 7.1135
+  Offset 0x00047200 | entropy: 7.0397
+  Offset 0x00047300 | entropy: 7.1645
+  Offset 0x00047400 | entropy: 7.0614
+  Offset 0x00047500 | entropy: 6.9754
+  Offset 0x00047600 | entropy: 7.1035
+  Offset 0x00047700 | entropy: 7.0545
+  Offset 0x00047800 | entropy: 7.0431
+  Offset 0x00047900 | entropy: 7.0920
+  Offset 0x00047a00 | entropy: 7.0305
+  Offset 0x00047b00 | entropy: 7.0251
+  Offset 0x00047c00 | entropy: 7.1459
+  Offset 0x00047d00 | entropy: 6.9968
+  Offset 0x00047e00 | entropy: 7.1627
+  Offset 0x00047f00 | entropy: 7.1066
+  Offset 0x00048000 | entropy: 6.9337
+  Offset 0x00048100 | entropy: 7.0213
+  Offset 0x00048200 | entropy: 7.1207
+  Offset 0x00048300 | entropy: 6.9626
+  Offset 0x00048400 | entropy: 7.0880
+  Offset 0x00048500 | entropy: 7.0753
+  Offset 0x00048600 | entropy: 7.0088
+  Offset 0x00048700 | entropy: 7.0090
+  Offset 0x00048800 | entropy: 7.1091
+  Offset 0x00048900 | entropy: 6.9762
+  Offset 0x00048a00 | entropy: 7.1184
+  Offset 0x00048b00 | entropy: 6.9849
+  Offset 0x00048c00 | entropy: 7.0675
+  Offset 0x00048d00 | entropy: 7.0427
+  Offset 0x00048e00 | entropy: 6.9830
+  Offset 0x00048f00 | entropy: 7.0709
+  Offset 0x00049000 | entropy: 7.0251
+  Offset 0x00049100 | entropy: 7.1663
+  Offset 0x00049200 | entropy: 7.0852
+  Offset 0x00049300 | entropy: 6.9894
+  Offset 0x00049400 | entropy: 7.0479
+  Offset 0x00049500 | entropy: 7.0915
+  Offset 0x00049600 | entropy: 6.9066
+  Offset 0x00049700 | entropy: 7.0617
+  Offset 0x00049800 | entropy: 7.1274
+  Offset 0x00049900 | entropy: 7.0737
+  Offset 0x00049a00 | entropy: 7.0852
+  Offset 0x00049b00 | entropy: 7.1653
+  Offset 0x00049c00 | entropy: 7.1276
+  Offset 0x00049d00 | entropy: 7.0207
+  Offset 0x00049e00 | entropy: 7.0667
+  Offset 0x00049f00 | entropy: 6.9697
+  Offset 0x0004a000 | entropy: 7.0071
+  Offset 0x0004a100 | entropy: 6.9092
+  Offset 0x0004a200 | entropy: 7.0229
+  Offset 0x0004a300 | entropy: 7.0563
+  Offset 0x0004a400 | entropy: 7.1474
+  Offset 0x0004a500 | entropy: 7.0237
+  Offset 0x0004a600 | entropy: 7.1106
+  Offset 0x0004a700 | entropy: 6.9886
+  Offset 0x0004a800 | entropy: 7.0883
+  Offset 0x0004a900 | entropy: 7.0847
+  Offset 0x0004aa00 | entropy: 6.9401
+  Offset 0x0004ab00 | entropy: 6.9960
+  Offset 0x0004ac00 | entropy: 7.0793
+  Offset 0x0004ad00 | entropy: 7.0920
+  Offset 0x0004ae00 | entropy: 7.0558
+  Offset 0x0004af00 | entropy: 7.0110
+  Offset 0x0004b000 | entropy: 7.2040 [ENCRYPTED/COMPRESSED]
+  Offset 0x0004b100 | entropy: 7.1373
+  Offset 0x0004b200 | entropy: 7.0880
+  Offset 0x0004b300 | entropy: 7.0782
+  Offset 0x0004b400 | entropy: 7.1843
+  Offset 0x0004b500 | entropy: 6.9728
+  Offset 0x0004b600 | entropy: 7.1687
+  Offset 0x0004b700 | entropy: 6.9911
+  Offset 0x0004b800 | entropy: 7.2507 [ENCRYPTED/COMPRESSED]
+  Offset 0x0004b900 | entropy: 7.0891
+  Offset 0x0004ba00 | entropy: 7.1300
+  Offset 0x0004bb00 | entropy: 7.0672
+  Offset 0x0004bc00 | entropy: 6.9573
+  Offset 0x0004bd00 | entropy: 7.1135
+  Offset 0x0004be00 | entropy: 7.1389
+  Offset 0x0004bf00 | entropy: 7.1497
+  Offset 0x0004c000 | entropy: 7.1325
+  Offset 0x0004c100 | entropy: 7.0816
+  Offset 0x0004c200 | entropy: 7.1551
+  Offset 0x0004c300 | entropy: 6.9911
+  Offset 0x0004c400 | entropy: 7.0800
+  Offset 0x0004c500 | entropy: 7.1100
+  Offset 0x0004c600 | entropy: 7.0788
+  Offset 0x0004c700 | entropy: 7.1765
+  Offset 0x0004c800 | entropy: 7.0531
+  Offset 0x0004c900 | entropy: 7.2210 [ENCRYPTED/COMPRESSED]
+  Offset 0x0004ca00 | entropy: 7.1351
+  Offset 0x0004cb00 | entropy: 7.1254
+  Offset 0x0004cc00 | entropy: 7.0600
+  Offset 0x0004cd00 | entropy: 7.0373
+  Offset 0x0004ce00 | entropy: 7.1199
+  Offset 0x0004cf00 | entropy: 7.0601
+  Offset 0x0004d000 | entropy: 7.2086 [ENCRYPTED/COMPRESSED]
+  Offset 0x0004d100 | entropy: 7.2341 [ENCRYPTED/COMPRESSED]
+  Offset 0x0004d200 | entropy: 7.1165
+  Offset 0x0004d300 | entropy: 7.0177
+  Offset 0x0004d400 | entropy: 7.0229
+  Offset 0x0004d500 | entropy: 4.9929
+  Offset 0x0004d600 | entropy: 0.0000
+  Offset 0x0004d700 | entropy: 0.0000
+  Offset 0x0004d800 | entropy: 0.2131
+  Offset 0x0004d900 | entropy: 1.4756
+  Offset 0x0004da00 | entropy: 3.2293
+  Offset 0x0004db00 | entropy: 2.8105
+  Offset 0x0004dc00 | entropy: 5.2058
+  Offset 0x0004dd00 | entropy: 5.2890
+  Offset 0x0004de00 | entropy: 5.1157
+  Offset 0x0004df00 | entropy: 5.8217
+  Offset 0x0004e000 | entropy: 6.0374
+  Offset 0x0004e100 | entropy: 5.9965
+  Offset 0x0004e200 | entropy: 5.6531
+  Offset 0x0004e300 | entropy: 5.8876
+  Offset 0x0004e400 | entropy: 5.6999
+  Offset 0x0004e500 | entropy: 5.5304
+  Offset 0x0004e600 | entropy: 5.8498
+  Offset 0x0004e700 | entropy: 5.2920
+  Offset 0x0004e800 | entropy: 5.4546
+  Offset 0x0004e900 | entropy: 5.3160
+  Offset 0x0004ea00 | entropy: 4.7506
+  Offset 0x0004eb00 | entropy: 5.2592
+  Offset 0x0004ec00 | entropy: 5.1171
+  Offset 0x0004ed00 | entropy: 4.3251
+  Offset 0x0004ee00 | entropy: 4.9742
+  Offset 0x0004ef00 | entropy: 5.0218
+  Offset 0x0004f000 | entropy: 3.8946
+  Offset 0x0004f100 | entropy: 4.7009
+  Offset 0x0004f200 | entropy: 4.7603
+  Offset 0x0004f300 | entropy: 3.2051
+  Offset 0x0004f400 | entropy: 4.7647
+  Offset 0x0004f500 | entropy: 4.5589
+  Offset 0x0004f600 | entropy: 2.3026
+  Offset 0x0004f700 | entropy: 1.5007
+  Offset 0x0004f800 | entropy: 0.0000
+  Offset 0x0004f900 | entropy: 0.7987
+  Offset 0x0004fa00 | entropy: 1.8151
+  Offset 0x0004fb00 | entropy: 1.0747
+  Offset 0x0004fc00 | entropy: 1.6779
+  Offset 0x0004fd00 | entropy: 4.0609
+  Offset 0x0004fe00 | entropy: 5.5273
+  Offset 0x0004ff00 | entropy: 6.1163
+  Offset 0x00050000 | entropy: 6.2536
+  Offset 0x00050100 | entropy: 6.1802
+  Offset 0x00050200 | entropy: 5.8869
+  Offset 0x00050300 | entropy: 5.5787
+  Offset 0x00050400 | entropy: 5.4139
+  Offset 0x00050500 | entropy: 5.3360
+  Offset 0x00050600 | entropy: 5.0940
+  Offset 0x00050700 | entropy: 5.0127
+  Offset 0x00050800 | entropy: 4.6904
+  Offset 0x00050900 | entropy: 4.6332
+  Offset 0x00050a00 | entropy: 2.1770
+  Offset 0x00050b00 | entropy: 1.9475
+  Offset 0x00050c00 | entropy: 0.4878
+  Offset 0x00050d00 | entropy: 5.0471
+  Offset 0x00050e00 | entropy: 6.1805
+  Offset 0x00050f00 | entropy: 6.4240
+  Offset 0x00051000 | entropy: 5.6714
+  Offset 0x00051100 | entropy: 5.5741
+  Offset 0x00051200 | entropy: 5.1112
+  Offset 0x00051300 | entropy: 5.1118
+  Offset 0x00051400 | entropy: 4.3463
+  Offset 0x00051500 | entropy: 2.7599
+  Offset 0x00051600 | entropy: 5.3066
+  Offset 0x00051700 | entropy: 5.6009
+  Offset 0x00051800 | entropy: 5.4171
+  Offset 0x00051900 | entropy: 3.8220
+  Offset 0x00051a00 | entropy: 2.2723
+  Offset 0x00051b00 | entropy: 0.0000
+  Offset 0x00051c00 | entropy: 0.0000
+  Offset 0x00051d00 | entropy: 0.6450
+  Offset 0x00051e00 | entropy: 1.0506
+  Offset 0x00051f00 | entropy: 1.0506
+  Offset 0x00052000 | entropy: 0.9353
+  Offset 0x00052100 | entropy: 1.2587
+  Offset 0x00052200 | entropy: 0.0000
+  Offset 0x00052300 | entropy: 0.0000
+  Offset 0x00052400 | entropy: 1.9409
+  Offset 0x00052500 | entropy: 0.0000
+  Offset 0x00052600 | entropy: 0.6450
+  Offset 0x00052700 | entropy: 1.1496
+  Offset 0x00052800 | entropy: 0.8014
+  Offset 0x00052900 | entropy: 1.2337
+  Offset 0x00052a00 | entropy: 0.0000
+  Offset 0x00052b00 | entropy: 1.5567
+  Offset 0x00052c00 | entropy: 0.0000
+  Offset 0x00052d00 | entropy: 1.0506
+  Offset 0x00052e00 | entropy: 1.0506
+  Offset 0x00052f00 | entropy: 0.5249
+  Offset 0x00053000 | entropy: 2.5806
+  Offset 0x00053100 | entropy: 1.8401
+  Offset 0x00053200 | entropy: 2.1050
+  Offset 0x00053300 | entropy: 2.6946
+  Offset 0x00053400 | entropy: 2.9129
+  Offset 0x00053500 | entropy: 3.0014
+  Offset 0x00053600 | entropy: 2.8302
+  Offset 0x00053700 | entropy: 2.8453
+  Offset 0x00053800 | entropy: 2.7005
+  Offset 0x00053900 | entropy: 2.3217
+  Offset 0x00053a00 | entropy: 2.0595
+  Offset 0x00053b00 | entropy: 2.4358
+  Offset 0x00053c00 | entropy: 2.7432
+  Offset 0x00053d00 | entropy: 3.0012
+  Offset 0x00053e00 | entropy: 3.1072
+  Offset 0x00053f00 | entropy: 2.9378
+  Offset 0x00054000 | entropy: 2.7777
+  Offset 0x00054100 | entropy: 2.3663
+  Offset 0x00054200 | entropy: 3.3448
+  Offset 0x00054300 | entropy: 3.5120
+  Offset 0x00054400 | entropy: 3.6505
+  Offset 0x00054500 | entropy: 3.3526
+  Offset 0x00054600 | entropy: 2.6786
+  Offset 0x00054700 | entropy: 2.7160
+  Offset 0x00054800 | entropy: 1.4422
+  Offset 0x00054900 | entropy: 2.4334
+  Offset 0x00054a00 | entropy: 3.0438
+  Offset 0x00054b00 | entropy: 3.1442
+  Offset 0x00054c00 | entropy: 3.3295
+  Offset 0x00054d00 | entropy: 3.2642
+  Offset 0x00054e00 | entropy: 2.9855
+  Offset 0x00054f00 | entropy: 2.0159
+  Offset 0x00055000 | entropy: 2.5804
+  Offset 0x00055100 | entropy: 2.5005
+  Offset 0x00055200 | entropy: 1.7689
+  Offset 0x00055300 | entropy: 3.3900
+  Offset 0x00055400 | entropy: 3.4871
+  Offset 0x00055500 | entropy: 3.5850
+  Offset 0x00055600 | entropy: 2.9240
+  Offset 0x00055700 | entropy: 2.9748
+  Offset 0x00055800 | entropy: 2.7248
+  Offset 0x00055900 | entropy: 3.3616
+  Offset 0x00055a00 | entropy: 3.8336
+  Offset 0x00055b00 | entropy: 3.6808
+  Offset 0x00055c00 | entropy: 3.1232
+  Offset 0x00055d00 | entropy: 3.4351
+  Offset 0x00055e00 | entropy: 3.2583
+  Offset 0x00055f00 | entropy: 3.3186
+  Offset 0x00056000 | entropy: 3.5557
+  Offset 0x00056100 | entropy: 2.0587
+  Offset 0x00056200 | entropy: 0.0000
+  Offset 0x00056300 | entropy: 0.0000
+  Offset 0x00056400 | entropy: 0.0000
+  Offset 0x00056500 | entropy: 0.0000
+  Offset 0x00056600 | entropy: 0.0000
+  Offset 0x00056700 | entropy: 0.0000
+  Offset 0x00056800 | entropy: 0.0000
+  Offset 0x00056900 | entropy: 0.0000
+  Offset 0x00056a00 | entropy: 0.0000
+  Offset 0x00056b00 | entropy: 0.0000
+  Offset 0x00056c00 | entropy: 0.0000
+  Offset 0x00056d00 | entropy: 0.0000
+  Offset 0x00056e00 | entropy: 0.0000
+  Offset 0x00056f00 | entropy: 0.0000
+  Offset 0x00057000 | entropy: 4.5025
+  Offset 0x00057100 | entropy: 4.6409
+  Offset 0x00057200 | entropy: 4.4537
+  Offset 0x00057300 | entropy: 0.7787
+  Offset 0x00057400 | entropy: 0.0000
+  Offset 0x00057500 | entropy: 0.0000
+  Offset 0x00057600 | entropy: 0.0000
+  Offset 0x00057700 | entropy: 0.0000
+  Offset 0x00057800 | entropy: 0.0000
+  Offset 0x00057900 | entropy: 0.0000
+  Offset 0x00057a00 | entropy: 0.0000
+  Offset 0x00057b00 | entropy: 0.0000
+  Offset 0x00057c00 | entropy: 0.0000
+  Offset 0x00057d00 | entropy: 0.0000
+  Offset 0x00057e00 | entropy: 0.0000
+  Offset 0x00057f00 | entropy: 0.0000
+
+------------------------------------------------------
+  Hash Calculator
+------------------------------------------------------
+MD5   : 2869c2de5d78f54284263cae4833da01
+SHA256: 643a6da238eb90719d8a5fca65ccbd1c7a1cead7f1ae860b68ae008faf887389
+
+======================================================
+                    END OF REPORT                     
+======================================================
