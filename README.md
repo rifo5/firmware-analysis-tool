@@ -2,6 +2,10 @@
 
 Firmware ve diğer ikili (binary) dosyaları çalıştırmadan inceleyen, C++17 ile yazılmış bir komut satırı aracı. Nesne yönelimli programlama projesi olarak geliştirildi ve harici kütüphane kullanmıyor.
 
+<p align="center">
+  <img src="docs/rapor.png" alt="Firmware Analysis Tool örnek analiz raporu" width="560">
+</p>
+
 ## Özellikler
 
 - **İmza tarama:** ELF, PE, ZIP, GZip, SquashFS, U-Boot, JFFS2 ve PNG dahil 15 imzayı dosyanın başında ve içinde arar
